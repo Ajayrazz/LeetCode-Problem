@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0621-task-scheduler) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0721-accounts-merge](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0721-accounts-merge) |
+| [0735-asteroid-collision](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0735-asteroid-collision) |
 | [0817-linked-list-components](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0817-linked-list-components) |
 | [0875-koko-eating-bananas](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0875-koko-eating-bananas) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0992-subarrays-with-k-different-integers) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0445-add-two-numbers-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0735-asteroid-collision) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Linked List
 |  |
@@ -405,4 +407,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0503-next-greater-element-ii) |
+## Simulation
+|  |
+| ------- |
+| [0735-asteroid-collision](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0735-asteroid-collision) |
 <!---LeetCode Topics End-->
