@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0012-integer-to-roman) |
 | [0445-add-two-numbers-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0445-add-two-numbers-ii) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/1248-count-number-of-nice-subarrays) |
 | [2409-count-days-spent-together](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/2409-count-days-spent-together) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/2816-double-a-number-represented-as-a-linked-list) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0301-remove-invalid-parentheses) |
 | [0424-longest-repeating-character-replacement](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0424-longest-repeating-character-replacement) |
 | [0721-accounts-merge](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0721-accounts-merge) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/1768-merge-strings-alternately) |
 | [2409-count-days-spent-together](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/2409-count-days-spent-together) |
 ## Hash Table
@@ -417,4 +419,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0735-asteroid-collision) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
