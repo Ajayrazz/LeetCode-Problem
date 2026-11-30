@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0240-search-a-2d-matrix-ii) |
+| [0283-move-zeroes](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0322-coin-change) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0031-next-permutation](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0031-next-permutation) |
 | [0151-reverse-words-in-a-string](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0151-reverse-words-in-a-string) |
+| [0283-move-zeroes](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0443-string-compression) |
 | [1768-merge-strings-alternately](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/1768-merge-strings-alternately) |
