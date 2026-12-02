@@ -11,16 +11,16 @@
 class Solution {
     public ListNode reverseKGroup(ListNode head, int k) {
         if(head == null) return head;
-        int size = 0;
         ListNode current = head;
+        int size = 0;
         while(current != null){
             size += 1;
             current = current.next;
         }
 
         if(size < k) return head;
-        current = head;
         ListNode next = null, prev = null;
+        current = head;
         int count = 0;
         while(current != null && count < k){
             next = current.next;
