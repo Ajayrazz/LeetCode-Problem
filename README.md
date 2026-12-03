@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0098-validate-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0113-path-sum-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0130-surrounded-regions](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0130-surrounded-regions) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0130-surrounded-regions](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0130-surrounded-regions) |
 | [0301-remove-invalid-parentheses](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0301-remove-invalid-parentheses) |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0098-validate-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0112-path-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0113-path-sum-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0437-path-sum-iii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0437-path-sum-iii) |
@@ -279,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0098-validate-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0112-path-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0113-path-sum-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0437-path-sum-iii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0437-path-sum-iii) |
