@@ -7,11 +7,14 @@ class Solution {
         queue.add(0);
 
         while(!queue.isEmpty()){
-            int node = queue.poll();
-            visited[node] = true;
-            for(int adjnode : rooms.get(node)){
-                if(!visited[adjnode]){
-                    queue.add(adjnode);
+            int size = queue.size();
+            for(int i = 0; i < size; i++){
+                int node = queue.poll();
+                for(int neighbor : rooms.get(node)){
+                    if(!visited[neighbor]){
+                        visited[neighbor] = true;
+                        queue.add(neighbor);
+                    }
                 }
             }
         }
