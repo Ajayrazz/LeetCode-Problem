@@ -8,6 +8,7 @@ class Solution {
 
     //Helper Function
     public void Helper(int index, int[] candidates, int target, List<List<Integer>> result, List<Integer> current){
+        //base case
         if(target == 0){
             result.add(new ArrayList<>(current));
             return;
