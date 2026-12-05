@@ -1,26 +1,20 @@
 class Solution {
     public int maxProfit(int[] prices) {
         int n = prices.length;
-        int[][] dp = new int[n][2];
-        for(int[] row : dp){
-            Arrays.fill(row, -1);
+        int[][] dp = new int[n + 1][2];
+        for(int index = n - 1; index >= 0; index--){
+            for(int buy = 0; buy <= 1; buy++){
+                int profit = 0;
+                if(buy == 1){
+                    profit = Math.max(dp[index + 1][1], -prices[index] + dp[index + 1][0]);
+                }
+                else {
+                    profit = Math.max(dp[index + 1][0], prices[index] + dp[index + 1][1]);
+                }
+                //update dp
+                dp[index][buy] = profit;
+            }
         }
-        return Helper(0, 1, prices, dp);
-    }
-
-    //Helper Function
-    public int Helper(int index, int buy, int[] prices, int[][] dp){
-        if(index == prices.length) return 0;
-        if(dp[index][buy] != -1) return dp[index][buy];
-        int profit = 0;
-        if(buy == 1){
-            profit = Math.max(Helper(index + 1, 1, prices, dp), -prices[index] + Helper(index + 1, 0, prices, dp));
-        }
-        else {
-            profit = Math.max(Helper(index + 1, 0, prices, dp), prices[index] + Helper(index + 1, 1, prices, dp));
-        }
-
-        //update dp
-        return dp[index][buy] = profit;
+        return dp[0][1];
     }
 }
