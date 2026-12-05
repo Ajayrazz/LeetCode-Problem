@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0051-n-queens) |
+| [0063-unique-paths-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0079-word-search) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0044-wildcard-matching](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0044-wildcard-matching) |
 | [0062-unique-paths](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0063-unique-paths-ii) |
 | [0072-edit-distance](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0072-edit-distance) |
 | [0119-pascals-triangle-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0119-pascals-triangle-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0037-sudoku-solver) |
+| [0063-unique-paths-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0130-surrounded-regions) |
