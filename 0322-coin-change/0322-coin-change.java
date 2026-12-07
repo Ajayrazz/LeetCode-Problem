@@ -2,31 +2,28 @@ class Solution {
     public int coinChange(int[] coins, int amount) {
         int n = coins.length;
         int[][] dp = new int[n][amount + 1];
-        for(int[] row : dp){
-            Arrays.fill(row, -1);
-        }
-        int ans = coinChangeUtil(n - 1, amount, coins, dp);
-        if(ans >= (int) Math.pow(10, 9)) return -1;
-        return ans;
-    }
 
-    //coinChangeUtil function
-    public int coinChangeUtil(int index, int amount, int[] coins, int[][] dp){
-        //base case
-        if(index == 0){
-            if(amount % coins[index] == 0) return amount / coins[index];
-            return (int) Math.pow(10, 9);
+        for(int target = 0; target <= amount; target++){
+            if(target % coins[0] == 0){
+                dp[0][target] = target / coins[0];
+            }
+            else {
+                dp[0][target] = (int) Math.pow(10, 9);
+            }
         }
 
-        if(dp[index][amount] != -1) return dp[index][amount];
-
-        int notTake = coinChangeUtil(index - 1, amount, coins, dp);
-        int take = (int) Math.pow(10, 9);
-        if(coins[index] <= amount){
-            take = 1 + coinChangeUtil(index, amount - coins[index], coins, dp);
+        for(int index = 1; index < n; index++){
+            for(int target = 0; target <= amount; target++){
+                int notTake = dp[index - 1][target];
+                int take = (int) Math.pow(10, 9);
+                if(coins[index] <= target){
+                    take = 1 + dp[index][target - coins[index]];
+                }
+                //update dp
+                dp[index][target] = Math.min(take, notTake);
+            }
         }
-        
-        //update dp
-        return dp[index][amount] = Math.min(take, notTake);
+
+        return dp[n - 1][amount] == (int) Math.pow(10, 9) ? -1 : dp[n - 1][amount];
     }
 }
