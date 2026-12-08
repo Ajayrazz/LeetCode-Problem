@@ -7,7 +7,7 @@ class Solution {
 
         if(i >= 0){
             int j = nums.length - 1;
-            while(j >= 0 && nums[j] <= nums[i]){
+            while(nums[j] <= nums[i]){
                 j--;
             }
 
