@@ -13,7 +13,8 @@ class Solution {
     }
 
     //Helper Function
-    public void Helper(int col, int n, char[][] board, List<List<String>> result,int[] leftRow, int[] lowerDiag, int[] upperDiag){
+    public void Helper(int col, int n, char[][] board, List<List<String>> result, int[] leftRow, int[] lowerDiag, int[] upperDiag){
+        //base case
         if(col == n){
             result.add(construct(board));
             return;
@@ -34,7 +35,7 @@ class Solution {
         }
     }
 
-    //construct function
+    //contruct function
     public List<String> construct(char[][] board){
         List<String> result = new ArrayList<>();
         for(int i = 0; i < board.length; i++){
