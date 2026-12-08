@@ -1,8 +1,8 @@
 class Solution {
     public List<List<Integer>> permuteUnique(int[] nums) {
         if(nums == null || nums.length == 0) return new ArrayList<>();
-        List<List<Integer>> result = new ArrayList<>();
         Arrays.sort(nums);
+        List<List<Integer>> result = new ArrayList<>();
         boolean[] visited = new boolean[nums.length];
         Helper(nums, result, new ArrayList<>(), visited);
         return result;
