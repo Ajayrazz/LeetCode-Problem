@@ -9,6 +9,7 @@ class Solution {
 
     //Helper Function
     public void Helper(int index, int[] nums, List<List<Integer>> result, List<Integer> current){
+        //add current to result
         result.add(new ArrayList<>(current));
         for(int i = index; i < nums.length; i++){
             if(i > index && nums[i] == nums[i - 1]) continue;
