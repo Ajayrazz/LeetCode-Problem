@@ -7,7 +7,6 @@ class Solution {
 
     //Helper Function
     public void Helper(int index, int k, int n, List<List<Integer>> result, List<Integer> current){
-        //base case
         if(current.size() == k && n == 0){
             result.add(new ArrayList<>(current));
             return;
