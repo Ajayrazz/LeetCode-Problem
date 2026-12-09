@@ -1,7 +1,7 @@
 class LRUCache {
     class Node {
         int key, value;
-        Node next, prev;
+        Node prev, next;
         public Node(int key, int value){
             this.key = key;
             this.value = value;
@@ -13,9 +13,9 @@ class LRUCache {
     int capacity;
 
     public LRUCache(int capacity) {
-        this.capacity = capacity;
-        this.head = this.tail = null;
         map = new HashMap<>();
+        head = tail = null;
+        this.capacity = capacity;
     }
     
     public int get(int key) {
