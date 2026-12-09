@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0011-container-with-most-water) |
+| [0018-4sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0037-sudoku-solver) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0047-permutations-ii) |
 | [0621-task-scheduler](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0621-task-scheduler) |
 | [0721-accounts-merge](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0721-accounts-merge) |
@@ -395,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0011-container-with-most-water) |
+| [0018-4sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0031-next-permutation) |
 | [0151-reverse-words-in-a-string](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0283-move-zeroes) |
