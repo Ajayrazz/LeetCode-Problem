@@ -32,7 +32,6 @@ class Solution {
             Helper(root.left, targetSum, result, current, currentSum);
             Helper(root.right, targetSum, result, current, currentSum);
         }
-
         current.remove(current.size() - 1);
     }
 }
