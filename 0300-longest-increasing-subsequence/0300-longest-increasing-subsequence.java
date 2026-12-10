@@ -10,7 +10,6 @@ class Solution {
                     dp[i] = Math.max(dp[i], 1 + dp[j]);
                 }
             }
-            //update ans
             ans = Math.max(ans, dp[i]);
         }
         return ans;
