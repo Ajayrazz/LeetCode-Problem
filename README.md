@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0155-min-stack) |
 | [0208-implement-trie-prefix-tree](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0208-implement-trie-prefix-tree) |
+| [0295-find-median-from-data-stream](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0295-find-median-from-data-stream) |
 | [0355-design-twitter](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0355-design-twitter) |
 | [0919-complete-binary-tree-inserter](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0919-complete-binary-tree-inserter) |
 ## Trie
@@ -410,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0056-merge-intervals) |
+| [0295-find-median-from-data-stream](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0621-task-scheduler) |
 | [0721-accounts-merge](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0721-accounts-merge) |
@@ -424,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0031-next-permutation) |
 | [0151-reverse-words-in-a-string](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0283-move-zeroes) |
+| [0295-find-median-from-data-stream](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0295-find-median-from-data-stream) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0443-string-compression) |
@@ -484,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0239-sliding-window-maximum) |
+| [0295-find-median-from-data-stream](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0355-design-twitter) |
 | [0621-task-scheduler](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0621-task-scheduler) |
@@ -612,4 +616,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0056-merge-intervals) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
