@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0005-longest-palindromic-substring) |
 | [0012-integer-to-roman](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0022-generate-parentheses) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0044-wildcard-matching) |
@@ -421,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0031-next-permutation) |
@@ -620,4 +623,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0295-find-median-from-data-stream) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
