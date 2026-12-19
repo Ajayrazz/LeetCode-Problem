@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0416-partition-equal-subset-sum) |
 | [0419-battleships-in-a-board](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0419-battleships-in-a-board) |
+| [0435-non-overlapping-intervals](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0435-non-overlapping-intervals) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0454-4sum-ii) |
 | [0494-target-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0494-target-sum) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0416-partition-equal-subset-sum) |
+| [0435-non-overlapping-intervals](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0518-coin-change-ii) |
@@ -415,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0056-merge-intervals) |
 | [0295-find-median-from-data-stream](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0621-task-scheduler) |
 | [0721-accounts-merge](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0721-accounts-merge) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -511,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0334-increasing-triplet-subsequence](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0334-increasing-triplet-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0435-non-overlapping-intervals) |
 | [0605-can-place-flowers](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0605-can-place-flowers) |
 | [0621-task-scheduler](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0621-task-scheduler) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
