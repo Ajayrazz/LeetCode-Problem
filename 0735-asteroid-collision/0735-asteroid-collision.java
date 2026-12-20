@@ -21,9 +21,9 @@ class Solution {
         }
 
         int[] result = new int[stack.size()];
-        int lastIndex = stack.size() - 1;
+        int index = stack.size() - 1;
         while(!stack.isEmpty()){
-            result[lastIndex--] = stack.pop();
+            result[index--] = stack.pop();
         }
 
         return result;
