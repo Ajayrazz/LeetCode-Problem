@@ -15,7 +15,7 @@ class Solution {
         }
 
         for(int[] edge : connections){
-            adj.get(edge[0]).add(new Pair(edge[1] , 1));
+            adj.get(edge[0]).add(new Pair(edge[1], 1));
             adj.get(edge[1]).add(new Pair(edge[0], 0));
         }
 
@@ -27,10 +27,10 @@ class Solution {
     //Helper Function
     public void Helper(int node, List<List<Pair>> adj, boolean[] visited){
         visited[node] = true;
-        for(Pair current : adj.get(node)){
-            if(!visited[current.first]){
-                count += current.second;
-                Helper(current.first, adj, visited);
+        for(Pair neighbor : adj.get(node)){
+            if(!visited[neighbor.first]){
+                count += neighbor.second;
+                Helper(neighbor.first, adj, visited);
             }
         }
     }
