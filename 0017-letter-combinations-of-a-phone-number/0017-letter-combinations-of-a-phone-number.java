@@ -9,7 +9,6 @@ class Solution {
         '8', "tuv",
         '9', "wxyz"
     );
-
     public List<String> letterCombinations(String digits) {
         if(digits == null || digits.length() == 0) return new ArrayList<>();
         List<String> result = new ArrayList<>();
@@ -19,7 +18,6 @@ class Solution {
 
     //Helper Function
     public void Helper(int index, String digits, List<String> result, String current){
-        //base case
         if(current.length() == digits.length()){
             result.add(current);
             return;
