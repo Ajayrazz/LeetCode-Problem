@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0051-n-queens) |
+| [0054-spiral-matrix](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0074-search-a-2d-matrix) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0079-word-search) |
@@ -584,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0735-asteroid-collision) |
 | [2352-equal-row-and-column-pairs](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/2390-removing-stars-from-a-string) |
