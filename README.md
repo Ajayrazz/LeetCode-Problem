@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0012-integer-to-roman) |
+| [0048-rotate-image](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0062-unique-paths) |
 | [0445-add-two-numbers-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0445-add-two-numbers-ii) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0063-unique-paths-ii) |
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0079-word-search) |
