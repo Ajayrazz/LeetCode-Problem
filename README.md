@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0454-4sum-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0454-4sum-ii) |
+| [0485-max-consecutive-ones](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0503-next-greater-element-ii) |
