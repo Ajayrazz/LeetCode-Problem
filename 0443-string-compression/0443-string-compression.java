@@ -7,10 +7,9 @@ class Solution {
             char ch = chars[i];
             int count = 0;
             while(j < chars.length && chars[j] == ch){
-                count++;
+                count += 1;
                 j++;
             }
-            //add to sb
             sb.append(ch);
             if(count > 1){
                 sb.append(count);
