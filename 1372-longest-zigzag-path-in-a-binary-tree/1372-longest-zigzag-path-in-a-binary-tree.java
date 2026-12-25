@@ -14,18 +14,18 @@
  * }
  */
 class Solution {
-    public int maxLen = 0;
+    public int maxlen = 0;
     public int longestZigZag(TreeNode root) {
         if(root == null) return 0;
         dfs(root, true, 0);
         dfs(root, false, 0);
-        return maxLen;
+        return maxlen;
     }
 
     //dfs function
     public void dfs(TreeNode root, boolean goLeft, int depth){
         if(root == null) return;
-        maxLen = Math.max(maxLen, depth);
+        maxlen = Math.max(maxlen, depth);
         if(goLeft){
             dfs(root.left, false, depth + 1);
             dfs(root.right, true, 1);
