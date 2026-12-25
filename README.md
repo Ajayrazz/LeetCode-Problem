@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0301-remove-invalid-parentheses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0443-string-compression) |
 | [0516-longest-palindromic-subsequence](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0516-longest-palindromic-subsequence) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0032-longest-valid-parentheses) |
 | [0155-min-stack](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0155-min-stack) |
+| [0394-decode-string](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0503-next-greater-element-ii) |
@@ -485,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0025-reverse-nodes-in-k-group) |
 | [0044-wildcard-matching](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0044-wildcard-matching) |
 | [0206-reverse-linked-list](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0206-reverse-linked-list) |
+| [0394-decode-string](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0394-decode-string) |
 ## Queue
 |  |
 | ------- |
