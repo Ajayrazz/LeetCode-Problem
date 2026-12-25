@@ -25,8 +25,10 @@ class Solution {
         int count = 0;
         currentSum += root.val;
         if(currentSum == targetSum) count += 1;
+        
         count += dfs(root.left, targetSum, currentSum);
         count += dfs(root.right, targetSum, currentSum);
+
         return count;
     }
 }
