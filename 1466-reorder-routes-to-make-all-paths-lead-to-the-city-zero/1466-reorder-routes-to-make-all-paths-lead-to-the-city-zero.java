@@ -7,7 +7,7 @@ class Pair {
 }
 
 class Solution {
-    public int count = 0;
+    public int totalEdge = 0;
     public int minReorder(int n, int[][] connections) {
         List<List<Pair>> adj = new ArrayList<>();
         for(int i = 0; i < n; i++){
@@ -20,17 +20,17 @@ class Solution {
         }
 
         boolean[] visited = new boolean[n];
-        Helper(0, adj, visited);
-        return count;
+        dfs(0, adj, visited);
+        return totalEdge;
     }
 
-    //Helper Function
-    public void Helper(int node, List<List<Pair>> adj, boolean[] visited){
+    //dfs function
+    public void dfs(int node, List<List<Pair>> adj, boolean[] visited){
         visited[node] = true;
         for(Pair neighbor : adj.get(node)){
             if(!visited[neighbor.first]){
-                count += neighbor.second;
-                Helper(neighbor.first, adj, visited);
+                totalEdge += neighbor.second;
+                dfs(neighbor.first, adj, visited);
             }
         }
     }
