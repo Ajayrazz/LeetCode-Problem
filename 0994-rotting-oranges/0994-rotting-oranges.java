@@ -32,17 +32,16 @@ class Solution {
                         continue;
                     }
 
+                    //make it rotten
                     grid[nRow][nCol] = 2;
                     queue.add(new int[]{nRow, nCol});
                 }
             }
-
-            //if queue is not empty
             if(!queue.isEmpty()){
                 minCount += 1;
             }
         }
 
-        return freshCount == count ? minCount : -1;
+        return count == freshCount ? minCount : -1;
     }
 }
