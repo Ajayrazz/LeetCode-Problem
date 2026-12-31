@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0079-word-search) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0044-wildcard-matching) |
 | [0062-unique-paths](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0072-edit-distance) |
 | [0119-pascals-triangle-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0120-triangle) |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Ajayrazz/LeetCode-Problem/tree/master/0130-surrounded-regions) |
