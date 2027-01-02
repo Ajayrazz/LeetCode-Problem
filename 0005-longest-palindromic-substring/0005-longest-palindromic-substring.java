@@ -8,16 +8,17 @@ class Solution {
             if(odd.length() > ans.length()) ans = odd;
             if(even.length() > ans.length()) ans = even;
         }
+
         return ans;
     }
 
     //expandAlongRadius function
     public String expandAlongRadius(String s, int left, int right){
-        while(left >= 0 && right < s.length()){
-            if(s.charAt(left) != s.charAt(right)) break;
+        while(left >= 0 && right < s.length() && s.charAt(left) == s.charAt(right)){
             left--;
             right++;
         }
+
         return s.substring(left + 1, right);
     }
 }
